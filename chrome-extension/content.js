@@ -685,6 +685,9 @@
       font-family: var(--agent-font-ui);
       padding: 10px 16px;
       z-index: ${Z_INDEX_PANEL};
+      /* Open menus (e.g. Radix DropdownMenu / Select) set body { pointer-events: none };
+         with the page frozen they stay open, so the panel must not inherit it. */
+      pointer-events: auto;
       box-shadow: 0 -4px 24px var(--agent-shadow);
       border-top: 1px solid var(--agent-border-muted);
     }
